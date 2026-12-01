@@ -1,14 +1,14 @@
 {
   "enabled": true,
   "maintenance": false,
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "title": "Nova atualização disponível",
   "message": "Uma nova versão do PlayMoz Lite está disponível com melhorias e correções.",
   "maintenanceTitle": "PlayMoz em manutenção",
   "maintenanceMessage": "Estamos a fazer melhorias. Volte a tentar mais tarde.",
-  "apkPureUrl": "https://apkpure.com/search?q=PlayMoz%20Lite",
-  "apkUrl": "https://www.mediafire.com/file/coajm92qnak0wkw/PlayMoz_Lite.apk/file",
+  "apkPureUrl": "https://appteka.store/app/e34r345404",
+  "apkUrl": "https://appteka.store/app/e34r345404",
   "homeUrl": "https://playmoz.xyz",
   "allowedHosts": [
     "golplay.site",
