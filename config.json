@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "maintenance": false,
+  "maintenance": true,
   "versionCode": 5,
   "versionName": "1.4",
   "title": "Nova atualização disponível",
